@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging/build output
+build/
+dist/
+*.egg-info/
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated extractor outputs.
+# Keep the checked-in sample outputs below.
+*_data.csv
+*_analysis.csv
+!room_data.csv
+!room_analysis.csv
