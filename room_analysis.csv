@@ -1,0 +1,32 @@
+BUILDING SUMMARY
+
+Building Part,Total Walls,External Walls,Party Walls,Perimeter Length (m),External Wall Length (m),Party Wall Length (m),Total Wall Area (m²),Floor Area (m²),Windows,Doors
+Main,11,11,0,23.482,23.482,0,4.697,0.878,2,3
+
+DETAILED WALL DATA
+
+Building Part,Wall Name,Type,Width (m),Height (m),Depth (m),Area (m²),Position X,Position Y,Position Z
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_2940489C_79A9_462F_981A_20764DA3BAA5,external,1.696,0.2,2.374,0.339,-0.848,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_2EB963C8_3BF0_42D9_9DDB_ED8EA6DC0F35,external,1.124,0.2,2.374,0.225,-0.562,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_D29FEBB3_A62D_4297_8C80_A918142A3338,external,1.745,0.2,2.374,0.349,-0.873,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_687EB0D1_1C73_44C4_BFD5_2417F2276AF0,external,3.91,0.2,2.374,0.782,-1.955,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_62AF9060_8E57_4D19_9ACA_1D71DB0D8EE2,external,1.659,0.2,2.374,0.332,-0.829,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_05EEF221_B44B_4B45_9BBE_68509F357FCD,external,1.614,0.2,2.374,0.323,-0.807,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_652C1D2E_002F_41D4_932B_16276EACAF3D,external,1.208,0.2,2.374,0.242,-0.604,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_AEC669E3_8F4A_4B5B_AAD4_B9374305231D,external,1.052,0.2,2.374,0.21,-0.526,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_EC86A232_9CC7_4CFB_A669_7070CE09C1F6,external,1.211,0.2,2.374,0.242,-0.605,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_89018B6D_5783_4DC1_886F_C668AC4DC981,external,4.59,0.2,2.374,0.918,-2.295,-1.187,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/wall_E9429C19_6B93_44B4_AA7F_8E93EC623EAA,external,3.673,0.2,2.374,0.735,-1.836,-1.187,-0.1
+
+WINDOWS
+
+Building Part,Window Name,Width (m),Height (m),Area (m²),Position X,Position Y,Position Z
+Main,/room/Geom/Node_0/Node_1/Node_2/window_202FFA92_924F_4243_9EF6_931DE73DF5CE,1.015,0.2,0.203,-0.508,-0.601,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/window_594F89B3_D472_4C6E_BE02_6EA57CD7E857,0.927,0.2,0.185,-0.463,-0.493,-0.1
+
+DOORS
+
+Building Part,Door Name,Width (m),Height (m),Area (m²),Position X,Position Y,Position Z
+Main,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__3C275615_C295_48F8_8306_CA9C972A9224,0.832,0.201,0.167,-0.416,-1.002,-0.101
+Main,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__DAF778D2_920E_45AB_ADCA_8D992C565D3E,0.718,0.2,0.144,-0.359,-0.989,-0.1
+Main,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__776DDF81_8022_48EE_B5BF_03E286B81192,0.826,0.2,0.165,-0.413,-1.049,-0.1

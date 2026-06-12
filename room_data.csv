@@ -1,0 +1,17 @@
+Data Type,Name,Width (m),Height (m),Depth (m),Position X,Position Y,Position Z,Facing Direction,Area (m²)
+Window,/room/Geom/Node_0/Node_1/Node_2/window_30D54A92_7736_413F_AB43_468B314B0FCA,1.137,0.2,1.181,-0.569,-0.591,-0.1,South,0.227
+Window,/room/Geom/Node_0/Node_1/Node_2/window_8FE71E2B_88AD_481B_8CBD_559D210B1B72,0.882,0.2,1.055,-0.441,-0.528,-0.1,South,0.176
+Door,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__E8D2AA75_9505_4B61_A7F4_6F1EF1BCDAAB,0.834,0.218,,-0.417,-1.016,-0.109,N/A,0.182
+Door,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__709A60C1_5601_4D15_97DE_CCCEB35CF143,0.748,0.2,,-0.374,-1.021,-0.1,N/A,0.15
+Door,/room/Geom/Node_0/Node_1/Node_2/door_isOpen__false__F45E2F4A_653C_4FD0_9061_B59AA067FD0E,0.799,0.2,,-0.4,-1.073,-0.1,N/A,0.16
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_3BF99603_7002_4EE6_BA74_20BE18026D00,1.812,0.2,2.369,,,,N/A,0.362
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_2ED89349_34A6_4E21_B575_A22F12F6697C,1.713,0.2,2.369,,,,N/A,0.343
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_EB3E7AF6_B5C8_4EE7_B8EA_4BBE30E8A6E2,1.139,0.2,2.369,,,,N/A,0.228
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_986FE827_FB95_4A39_BF86_449EA870D387,4.602,0.2,2.369,,,,N/A,0.92
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_66D3E25F_908C_4168_A5A9_C7E2D3A5EB41,3.594,0.2,2.369,,,,N/A,0.719
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_A1E16B29_15D6_4068_AF44_C3676F34C68B,3.019,0.2,2.369,,,,N/A,0.604
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_E1453089_DBF6_40C8_9C27_41550B79803D,1.667,0.2,2.369,,,,N/A,0.333
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_99124E32_E100_42A4_8487_D00DFD24F619,1.11,0.2,2.369,,,,N/A,0.222
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_F4B14B80_B58B_4BB1_A4DC_08153E6A3830,1.005,0.2,2.369,,,,N/A,0.201
+Wall,/room/Geom/Node_0/Node_1/Node_2/wall_11A6391F_63A0_4579_9956_203A85A12A98,0.629,0.2,2.369,,,,N/A,0.126
+Wall,/room/Geom/Node_0/Node_1/Node_2/floor_99009BB8_15F3_4D93_90F4_E85ADF32A944,4.402,0.2,4.054,,,,N/A,0.88
